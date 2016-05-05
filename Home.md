@@ -1,5 +1,3 @@
-## Basic Setup
-
 We're going to assume that the slug for your project is `your-plugin`. Instantiating the settings library would go something like this:
 
 ```<?php
