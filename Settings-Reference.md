@@ -99,7 +99,7 @@ Beyond the required options, this field type takes no arguments.
 
 #### license (implements a license field)
 
-_The license field is a special field which implements a field for use with the Software Licensing extension for Easy Digital Downloads. See [Software Licensing](#) for more details._
+_The license field is a special field which implements a field for use with the Software Licensing extension for Easy Digital Downloads. See [Software Licensing](https://github.com/Section214/S214-Settings/wiki/Software-Licensing) for more details._
 
 |Field|Description|Default|
 |-----|-----------|-------|
