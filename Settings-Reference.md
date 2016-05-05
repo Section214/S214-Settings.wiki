@@ -52,6 +52,7 @@ Beyond the required options, this field type takes no arguments.
 |min|An integer identifying the lowest allowed value for this field|`0`|
 |step|A float identifying what to increment the field by when the up/down arrows are pressed|`1`|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+|readonly|A boolean specifying whether or not this field should be read only|`false`|
 
 #### password (implements a password field)
 
@@ -94,6 +95,16 @@ Beyond the required options, this field type takes no arguments.
 |Field|Description|Default|
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
+|size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+
+#### license (implements a license field)
+
+_The license field is a special field which implements a field for use with the Software Licensing extension for Easy Digital Downloads. See [Software Licensing](#) for more details._
+
+|Field|Description|Default|
+|-----|-----------|-------|
+|std|The default value for this field|empty string|
+|size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
 
 #### hook (implements a custom field through a WordPress action)
 
