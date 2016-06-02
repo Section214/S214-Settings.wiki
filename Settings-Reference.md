@@ -76,6 +76,11 @@ Beyond the required options, this field type takes no arguments.
 |select2|A boolean specifying whether or not to implement the Select2 library for this field|`false`|
 |multiple|A boolean specifying whether the select box should allow multiple selections|`false`|
 
+#### sysinfo (implements a system info display field)
+|Field|Description|Default|
+|-----|-----------|-------|
+|tab|The settings tab to load sysinfo on (this may seem redundant, but it prevents compiling everything on every page load)|empty string|
+
 #### text (implements a text field)
 
 |Field|Description|Default|
