@@ -1,4 +1,4 @@
-The arguments `id`, `name`, `desc` and `type` are __required__ for every field! Arguements in __bold__ are required.
+The arguments `id`, `name`, `desc` and `type` are __required__ for every field! Arguments in __bold__ are required.
 
 #### header (implements a simple header)
 
