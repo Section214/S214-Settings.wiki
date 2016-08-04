@@ -9,16 +9,23 @@ Beyond the required options, this field type takes no arguments.
 |Field|Description|Default|
 |-----|-----------|-------|
 |__options__|A multi-dimensional array of options in the format `'option-value' => 'Option Name'`|`null`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### color (implements a color select field)
 
 |Field|Description|Default|
 |-----|-----------|-------|
 |std|The default value for this field as an RGB hex code|empty string|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### descriptive_text (implements a descriptive text field)
 
-Beyond the required options, this field type takes no arguments.
+|Field|Description|Default|
+|-----|-----------|-------|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### editor (implements a rich text editor)
 
@@ -30,18 +37,24 @@ Beyond the required options, this field type takes no arguments.
 |wpautop|A boolean specifying whether or not to run text through the wpautop filter|`true`|
 |buttons|A boolean specifying whether or not to display the editor buttons|`true`|
 |teeny|A boolean specifying whether or not to use the editor 'teeny' mode|`false`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### html (implements a CodeMirror HTML field)
 
 |Field|Description|Default|
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### multicheck (implements a multicheck field)
 
 |Field|Description|Default|
 |-----|-----------|-------|
 |__options__|A multi-dimensional array of options in the format `'option-value' => 'Option Name'`|`null`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### number (implements a number field)
 
@@ -53,6 +66,8 @@ Beyond the required options, this field type takes no arguments.
 |step|A float identifying what to increment the field by when the up/down arrows are pressed|`1`|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
 |readonly|A boolean specifying whether or not this field should be read only|`false`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### password (implements a password field)
 
@@ -60,12 +75,16 @@ Beyond the required options, this field type takes no arguments.
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### radio (implements a radio button list field)
 
 |Field|Description|Default|
 |-----|-----------|-------|
 |std|The default item key for this field|empty string|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### select (implements a select field)
 
@@ -75,11 +94,15 @@ Beyond the required options, this field type takes no arguments.
 |placeholder|The placeholder to display if no option is selected|empty string|
 |select2|A boolean specifying whether or not to implement the Select2 library for this field|`false`|
 |multiple|A boolean specifying whether the select box should allow multiple selections|`false`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### sysinfo (implements a system info display field)
 |Field|Description|Default|
 |-----|-----------|-------|
 |tab|The settings tab to load sysinfo on (this may seem redundant, but it prevents compiling everything on every page load)|empty string|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### text (implements a text field)
 
@@ -88,12 +111,16 @@ Beyond the required options, this field type takes no arguments.
 |std|The default value for this field|empty string|
 |readonly|A boolean specifying whether or not this field should be read only|`false`|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### textarea (implements a text area)
 
 |Field|Description|Default|
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### upload (implements an upload field)
 
@@ -101,6 +128,8 @@ Beyond the required options, this field type takes no arguments.
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### license (implements a license field)
 
@@ -110,6 +139,8 @@ _The license field is a special field which implements a field for use with the 
 |-----|-----------|-------|
 |std|The default value for this field|empty string|
 |size|The size to display for this field. Valid values are `small`, `regular` and `large`|`regular`|
+|tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
+|tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
 #### hook (implements a custom field through a WordPress action)
 
