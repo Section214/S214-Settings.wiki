@@ -8,7 +8,6 @@ Beyond the required options, this field type takes no arguments.
 
 |Field|Description|Default|
 |-----|-----------|-------|
-|__options__|A multi-dimensional array of options in the format `'option-value' => 'Option Name'`|`null`|
 |tooltip_title|The title to (optionally) use for tooltips (requires tooltip_desc)|`null`|
 |tooltip_desc|The description to (optionally) use for tooltips (requires tooltip_title)|`null`|
 
