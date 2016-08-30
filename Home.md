@@ -111,10 +111,6 @@ function your_plugin_settings( $settings ) {
 add_filter( 'your_plugin_registered_settings', 'your_plugin_settings' );
 ```
 
-With this simple configuration, you should now have a settings page that looks like this:
-
-![](http://section214.com/wp-content/uploads/2016/05/Screen-Shot-2016-05-04-at-11.15.21-PM.png)
-
 Breaking down the settings array, you can see that it is a multi-dimensional array where each settings tab is a multi-dimensional array, and each setting is an array.
 
 ## Accessing Settings
